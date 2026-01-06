@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Shrinivas Kulkarni | Analyst Trainee | BSc. Computer Science</title>
+
+<style>
+:root{
+  --cyan:#00f6ff;
+  --bg:#020617;
+  --text:#e5e7eb;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Segoe UI",system-ui,sans-serif;}
+body{background:radial-gradient(ellipse at bottom,#020617 0%,#000 70%);color:var(--text);overflow-x:hidden;scroll-behavior:smooth;}
+
+/* 🌌 Milky Way */
+.milkyway{
+  position:fixed;
+  top:-20%;
+  left:-50%;
+  width:200%;
+  height:200%;
+  background:
+    radial-gradient(circle at 30% 50%, rgba(0,246,255,0.15), transparent 60%),
+    radial-gradient(circle at 70% 50%, rgba(0,246,255,0.1), transparent 65%);
+  filter:blur(100px);
+  z-index:-1;
+  animation: drift 150s linear infinite;
+  will-change: transform;
+}
+@keyframes drift{
+  0%{ transform: translate(0px, 0px); }
+  50%{ transform: translate(250px, 30px); }
+  100%{ transform: translate(0px, 0px); }
+}
+
+header{text-align:center;padding:110px 20px 70px}
+header h1{font-size:clamp(2.2rem,5vw,3rem);color:var(--cyan);text-shadow:0 0 25px rgba(0,246,255,.6)}
+header p{margin-top:12px;opacity:.85}
+section{max-width:1100px;margin:80px auto;padding:0 20px}
+.section-title{color:var(--cyan);font-size:1.6rem;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{background:rgba(255,255,255,.04);padding:25px;border-radius:16px;border:1px solid rgba(0,246,255,.15);backdrop-filter:blur(6px);transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 0 28px rgba(0,246,255,.28)}
+.analyst{animation:float 6s ease-in-out infinite;filter:drop-shadow(0 0 18px rgba(0,246,255,.25))}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@media(max-width:520px){.analyst{display:none} header{padding:90px 16px 50px} header h1{font-size:2rem} header p{font-size:.95rem} section{margin:60px auto;padding:0 16px} .section-title{font-size:1.35rem} .grid{grid-template-columns:1fr} .card{padding:20px}}
+@media(max-width:380px){header h1{font-size:1.8rem} header p{font-size:.9rem} .section-title{font-size:1.25rem} .card{padding:18px}}
+@media(hover:none){.card:hover{transform:none;box-shadow:none}}
+footer{text-align:center;padding:40px;opacity:.6}
+</style>
+</head>
+
+<body>
+<div class="milkyway"></div>
+
+<header>
+<h1>Shrinivas Kulkarni</h1>
+<p>📊 Analyst Trainee | 📈 Data Analytics | 🎓 BSc. Computer Science</p>
+<p>📞 8010394375 | 📧 shrinivaskulkarni2812@gmail.com</p>
+</header>
+
+<section>
+<h2 class="section-title">🚀 Professional Summary</h2>
+<div class="card">Motivated Analyst Trainee skilled in SQL, Python, Excel, Power BI concepts, and MySQL. Focused on converting data into actionable business insights.</div>
+</section>
+
+<section>
+<h2 class="section-title">🧠 Core Skills</h2>
+<div class="grid">
+<div class="card">SQL, Python, Excel</div>
+<div class="card">Power BI (Conceptual)</div>
+<div class="card">HTML, CSS, C#, .NET</div>
+<div class="card">MySQL</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">🧩 Academic Project</h2>
+<div class="card"><b>Project Management System</b><br><br>System to manage and track multiple students' academic projects.<br><br><i>Tech:</i> C#, .NET, HTML, CSS, MySQL</div>
+</section>
+
+<section>
+<h2 class="section-title">🐍 Python – Data Flow Visualization</h2>
+<div class="card">
+<div class="grid">
+<div class="card" style="text-align:center">📥 Raw Data<br><span style="opacity:.7">CSV / Excel / DB</span></div>
+<div class="card" style="text-align:center">🐍 Python Processing<br><span style="opacity:.7">Pandas • NumPy</span></div>
+<div class="card" style="text-align:center">📊 Insights & KPIs<br><span style="opacity:.7">Trends • Reports</span></div>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">☕ Java – Logic & Fundamentals</h2>
+<div class="grid">
+<div class="card">🔁 Loops & Conditions<br><span style="opacity:.7">Decision-making logic</span></div>
+<div class="card">🧮 OOP Basics<br><span style="opacity:.7">Classes & Objects</span></div>
+<div class="card">⚙️ Data Structures<br><span style="opacity:.7">Arrays, Lists (Basics)</span></div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">🌟 Activities</h2>
+<div class="card">NSS Volunteer & Theatre Group Member<br><span style="opacity:.8">Teamwork, leadership, communication & creativity.</span></div>
+</section>
+
+<section>
+<h2 class="section-title">🎓 Education</h2>
+<div class="grid">
+<div class="card">BSc Computer Science – Shivaji University<br><b>CGPA: 8.5</b></div>
+<div class="card">Data Analytics – AIS Pune</div>
+<div class="card">HSC – 51.83%</div>
+<div class="card">SSC – 82.20%</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">🔗 Connect With Me</h2>
+<div class="grid">
+<a class="card" href="https://www.linkedin.com/in/shrinivas-kulkarni-S2812" target="_blank">💼 LinkedIn</a>
+<a class="card" href="https://github.com/shrinivaskulkarni2812-alt" target="_blank">💻 GitHub</a>
+<a class="card" href="Shrinivas_Kulkarni_Resume.pdf" download>📄 Download Resume</a>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">📊 Power BI Dashboard Preview</h2>
+<div class="card" style="display:flex;gap:20px;flex-wrap:wrap;justify-content:center;align-items:flex-end">
+<div style="background:#0b1220;border-radius:14px;border:1px solid rgba(0,246,255,.25);padding:16px;min-width:320px">
+<div style="display:flex;gap:8px;margin-bottom:10px">
+<span style="width:10px;height:10px;border-radius:50%;background:#ff5f56"></span>
+<span style="width:10px;height:10px;border-radius:50%;background:#ffbd2e"></span>
+<span style="width:10px;height:10px;border-radius:50%;background:#27c93f"></span>
+<span style="margin-left:8px;font-size:.8rem;opacity:.6">Power BI Desktop</span>
+</div>
+<div style="display:flex;align-items:flex-end;gap:10px;height:220px">
+<div style="flex:1;height:60%;background:linear-gradient(180deg,rgba(0,246,255,.8),rgba(0,246,255,.2));border-radius:6px"></div>
+<div style="flex:1;height:40%;background:linear-gradient(180deg,rgba(0,246,255,.8),rgba(0,246,255,.2));border-radius:6px"></div>
+<div style="flex:1;height:75%;background:linear-gradient(180deg,rgba(0,246,255,.8),rgba(0,246,255,.2));border-radius:6px"></div>
+<div style="flex:1;height:85%;background:linear-gradient(180deg,rgba(0,246,255,.8),rgba(0,246,255,.2));border-radius:6px"></div>
+</div>
+</div>
+<div class="analyst">
+<svg viewBox="0 0 200 260" width="180">
+<circle cx="100" cy="55" r="35" fill="#e5e7eb"/>
+<path d="M65 55c5-30 65-30 70 0v5H65z" fill="#020617"/>
+<rect x="55" y="95" rx="18" ry="18" width="90" height="110" fill="#0b1220"/>
+<polygon points="100,120 92,150 100,175 108,150" fill="#00f6ff"/>
+</svg>
+</div>
+</div>
+</section>
+
+<footer>© 2026 Shrinivas Kulkarni</footer>
+</body>
+</html>
